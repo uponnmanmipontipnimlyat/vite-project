@@ -11,8 +11,8 @@ const [userCredential, setUserCredential] = useState({
 const handleLogin = (e) => {
     e.preventDefault()
 
-    if (userAccount[0].username === userCredential.username
-        && userAccount[0].password === userCredential.password) {
+    if (userAccount[2].username === userCredential.username
+        && userAccount[2].password === userCredential.password) {
             setIsLoggedIn(true);
     } else {
         alert("Credential is invalid")
