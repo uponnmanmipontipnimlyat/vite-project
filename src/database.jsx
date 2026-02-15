@@ -4,8 +4,7 @@ export const userAccount = [
     username: "upn01",
     password: "password",
     phonenumber: "",
-    imageUrl: "https://i.imgur.com/yXOvdOSs.jpg",
-    imageSize: 100,
+    imageSize: 110,
     hasStudentPaidFees: true
     
 },
@@ -29,4 +28,27 @@ export const userAccount = [
     imageSize: 100, 
     hasStudentPaidFees: false 
 }
+]
+
+export const phones = [
+  { title: 'Iphone 17 pro max', 
+    id: 1, 
+    description: "The iPhone 17 Pro Max is Apple’s largest, most powerful iPhone with a massive 6.9″ display, a cutting-edge A19 Pro chip, advanced camera system, long battery life, and premium aluminum design — ideal for photography, gaming, and heavy daily use.",
+    image: "https://i.ebayimg.com/thumbs/images/g/fCsAAOSwM0FnmQAc/s-l300.webp" 
+  },
+  { title: 'infinix hot 60 pro plus', 
+    id: 2, 
+    description: "The Infinix Hot 60 Pro Plus is a stylish, thin, and smooth-performing smartphone that delivers more than most phones in its price segment. Its bright AMOLED 144 Hz display, decent camera setup, long-lasting battery with fast charging, and generous memory/storage make it a compelling choice for students, casual gamers, and everyday smartphone users.",
+    image: "https://i.ebayimg.com/images/g/cl4AAeSw75Foe7Hi/s-l1600.webp"
+  },
+  { title: 'Tecno spark 40C', 
+    id: 3, 
+    description: "The Tecno Spark 40C is a budget Android smartphone with a big, smooth 120 Hz display, very long battery life, and all the essentials you need for everyday use — from social media and videos to casual gaming and messaging. It’s a good choice if you want solid basic performance and endurance without spending too much",
+    image: "https://i.ebayimg.com/images/g/lyAAAeSwYfNpVNcO/s-l1600.webp"
+  },
+  { title: 'Samsung galaxzy S25 ultra', 
+    id: 4, 
+    description: "The Samsung Galaxy S25 Ultra is a top-end, feature-rich Android smartphone that stands out for its big bright display, powerful Snapdragon chipset, versatile camera system, and strong AI and productivity tools (like the S Pen). It’s one of Samsung’s best devices if you want the most from a mobile phone in 2025–2026.",
+    image: "https://i.ebayimg.com/images/g/KLkAAeSwKvBpgIgU/s-l1600.webp"
+  }
 ]
